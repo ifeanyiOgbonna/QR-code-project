@@ -142,7 +142,7 @@ body {
   }
 }
 
-@media (width: 1093px) {
+@media (width: 912px) {
   .qr-code-container {
     width: 28%;
     padding-top: 2%;
@@ -153,7 +153,7 @@ body {
     border-radius: 10px;
   }
   .qr-title {
-    width: 80%;
+    width: 90%;
     font-size: 1.56rem; /* 25px */
     font-weight: bolder;
   }
@@ -161,7 +161,7 @@ body {
   .qr-description {
     padding-bottom: 25px;
     border-radius: 50px;
-    width: 90%;
+    width: 100%;
     font-size: 1.25rem; /* 20px */
   }
 }
