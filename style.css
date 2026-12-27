@@ -73,7 +73,7 @@ body {
 }
 
 /* 960px */
-@media (width: 960px) {
+@media (max-width: 960px) {
   .qr-code-container {
     width: 28%;
     padding-top: 2%;
@@ -96,7 +96,7 @@ body {
   }
 }
 
-@media (width: 1280px) {
+@media (max-width: 1280px) {
   .qr-code-container {
     width: 28%;
     padding-top: 2%;
