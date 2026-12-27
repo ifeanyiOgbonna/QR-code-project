@@ -118,3 +118,26 @@ body {
     font-size: 1.25rem; /* 20px */
   }
 }
+
+@media (width: 1024px) {
+  .qr-code-container {
+    width: 28%;
+    padding-top: 2%;
+  }
+
+  .qr-code-image {
+    width: 96%;
+    border-radius: 10px;
+  }
+  .qr-title {
+    width: 80%;
+    font-size: 1.56rem; /* 25px */
+  }
+
+  .qr-description {
+    padding-bottom: 25px;
+    border-radius: 50px;
+    width: 90%;
+    font-size: 1.25rem; /* 20px */
+  }
+}
