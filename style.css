@@ -83,7 +83,7 @@ body {
   }
 
   .qr-title {
-    width: 90%;
+    width: 100%;
     font-size: 1.875rem; /* 30px */
     font-weight: bolder;
   }
